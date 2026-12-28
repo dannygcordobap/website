@@ -3,7 +3,7 @@ nav: The shelf
 banner: shelf-nursery.jpg
 banner_alt: "The desk nursery: young orchids in small pots under three LED grow bars"
 side_image: shelf-wall.jpg
-side_image_alt: "The orchid wall: two orchids on a black wire rack, lit from above against a white wall"
+side_image_alt: "The orchid wall in bloom: a yellow Twinkle spilling out of a coffee mug above a white Phalaenopsis on a black wire rack"
 side_caption: The beginnings of something big
 
 # genus is italicized; "highlight: true" gives the note the orchid-pink tag
