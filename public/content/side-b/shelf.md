@@ -29,6 +29,21 @@ orchids:
     name: ""
     note: in bloom
     highlight: true
+
+# Photos under the list, two to a row. Captions take markdown (*italics*).
+gallery:
+  - file: orchid-phal.jpg
+    alt: "A white Phalaenopsis orchid facing the camera, with a deep magenta lip"
+    caption: "*Phalaenopsis*"
+  - file: orchid-phal-dark.jpg
+    alt: "A white Phalaenopsis orchid with a magenta lip, half in shadow against black"
+    caption: "*Phalaenopsis*, after dark"
+  - file: orchid-twinkle.jpg
+    alt: "Tiny yellow Twinkle flowers hanging from the end of a stem against black"
+    caption: "*Oncidium* Twinkle 'Oro'"
+  - file: orchid-twinkle-mug.jpg
+    alt: "Sprays of yellow Twinkle flowers in front of the coffee mug the plant grows in"
+    caption: "Twinkle 'Oro', potted in a coffee mug"
 ---
 
 It all started with an orchid from Target. It was on sale and likely to be thrown out. The flowers lasted a week max, but I kept at it. After getting it to spike and keeping it alive for a year I started to build out a small collection.

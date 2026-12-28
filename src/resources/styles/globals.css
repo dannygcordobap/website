@@ -275,6 +275,8 @@ figcaption { margin-top: 10px; font-family: var(--mono); font-size: 12px; color:
 .rows-ruled { border-top-color: var(--rule); }
 .orchid { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; padding: 18px 0; border-bottom: 1px solid var(--border); font-size: 22px; }
 
+.shelf-gallery { margin-top: 48px; }
+
 /* Film */
 .film { display: flex; flex-wrap: wrap; gap: 24px 16px; }
 .film figure { margin: 0; }
@@ -287,7 +289,8 @@ figcaption { margin-top: 10px; font-family: var(--mono); font-size: 12px; color:
 .status { display: flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; color: var(--muted); }
 .coffee { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--border); }
 .coffee h3 { margin: 0 0 12px; font-size: 26px; font-weight: 400; }
-.coffee-photo { flex: 1 1 360px; max-width: 480px; border-radius: 12px; }
+.coffee-photos { flex: 1 1 360px; max-width: 480px; display: flex; flex-direction: column; gap: 16px; }
+.coffee-photos .photo { border-radius: 12px; }
 .coffee .spec-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
 /* OneCard lockup (its own brand colors) */
@@ -323,7 +326,7 @@ figcaption { margin-top: 10px; font-family: var(--mono); font-size: 12px; color:
   .now-figure .photo { flex: none; aspect-ratio: 1 / 1 !important; }
   .row-when, .about-q, .excerpt-label { flex-basis: 100%; }
   .footer-right { align-items: flex-start; }
-  .hero-photo, .side-figure, .coffee-photo { max-width: none; }
+  .hero-photo, .side-figure, .coffee-photos { max-width: none; }
   .orchid { font-size: 20px; }
 }
 

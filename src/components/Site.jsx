@@ -477,6 +477,20 @@ function SideB({ c, site, onFlip }) {
             </figure>
           )}
         </div>
+        {asList(shelf.data.gallery).length > 0 && (
+          <div className="film shelf-gallery">
+            {asList(shelf.data.gallery).map((p) => (
+              <figure key={p.file} className="film-tall">
+                <Photo file={p.file} alt={p.alt} ratio="4 / 5" />
+                {show(p.caption) && (
+                  <figcaption>
+                    <MdInline>{p.caption}</MdInline>
+                  </figcaption>
+                )}
+              </figure>
+            ))}
+          </div>
+        )}
       </section>
 
       <section id="b-3" className="section">
@@ -537,7 +551,10 @@ function SideB({ c, site, onFlip }) {
               {show(coffee.body) && <p className="prose-lg">{coffee.body}</p>}
               <Spec items={coffee.spec} className="spec-strip spec-tight" />
             </div>
-            <Photo file={coffee.image} alt={coffee.image_alt} ratio="4 / 3" className="coffee-photo" />
+            <div className="coffee-photos">
+              <Photo file={coffee.image} alt={coffee.image_alt} ratio="4 / 3" />
+              <Photo file={coffee.second_image} alt={coffee.second_image_alt} ratio="4 / 3" />
+            </div>
           </div>
         )}
       </section>
