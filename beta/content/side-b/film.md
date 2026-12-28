@@ -12,10 +12,4 @@ photos:
   - file: film-polaroid.jpg
     alt: An instant photo of pink blossoms against a dark sky
     caption: "[ Tokyo, Japan; 2016; Polaroid OneStep ]"
-  - file: film-phalaenopsis.jpg
-    alt: A white Phalaenopsis orchid with a magenta lip against a black background
-    caption: "[ Seattle, WA; 2026; Canon Rebel T3i ]"
-  - file: film-twinkle.jpg
-    alt: Tiny yellow Oncidium Twinkle flowers against a black background
-    caption: "[ Seattle, WA; 2026; Canon Rebel T3i ]"
 ---
