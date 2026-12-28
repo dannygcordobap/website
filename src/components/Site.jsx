@@ -545,12 +545,10 @@ function SideB({ c, site, onFlip }) {
           </div>
         )}
         {coffee.title && (
-          <div className="split coffee">
-            <div className="split-main">
-              <h3>{coffee.title}</h3>
-              {show(coffee.body) && <p className="prose-lg">{coffee.body}</p>}
-              <Spec items={coffee.spec} className="spec-strip spec-tight" />
-            </div>
+          <div className="coffee">
+            <h3>{coffee.title}</h3>
+            {show(coffee.body) && <p className="prose-lg">{coffee.body}</p>}
+            <Spec items={coffee.spec} className="spec-strip spec-tight" />
             <div className="coffee-photos">
               <Photo file={coffee.image} alt={coffee.image_alt} ratio="4 / 3" />
               <Photo file={coffee.second_image} alt={coffee.second_image_alt} ratio="4 / 3" />
