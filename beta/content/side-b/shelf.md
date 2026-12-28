@@ -13,11 +13,11 @@ orchids:
     note: seedling
   - genus: Oncidium
     name: "Twinkle 'Oro'"
-    note: spiking
+    note: in bloom
     highlight: true
   - genus: Oncidium
     name: "Twinkle 'Fantasy'"
-    note: spiking
+    note: in bloom
     highlight: true
   - genus: Oncidium
     name: "Rex's Luck 'Firefly'"
@@ -27,7 +27,7 @@ orchids:
     note: seedling
   - genus: Phalaenopsis
     name: ""
-    note: spiking
+    note: in bloom
     highlight: true
 ---
 
