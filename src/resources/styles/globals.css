@@ -279,7 +279,7 @@ figcaption { margin-top: 10px; font-family: var(--mono); font-size: 12px; color:
 .film { display: flex; flex-wrap: wrap; gap: 24px 16px; }
 .film figure { margin: 0; }
 .film-wide { flex: 1 1 100%; }
-.film-tall { flex: 1 1 300px; }
+.film-tall { flex: 1 1 max(300px, calc(50% - 16px)); }
 
 /* Someday */
 .someday p { margin: 0 0 16px; font-size: clamp(32px, 5vw, 48px); line-height: 1.2; max-width: 820px; }
